@@ -2,6 +2,8 @@ const express = require('express')
 const app = express()
 const PORT = 3000
 
+// Final Commit for Activity 2
+
 // Importante: Para mabasa ng server ang data na ipapadala natin sa POST
 app.use(express.json())
 
